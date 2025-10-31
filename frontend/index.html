@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campaign Asset Generator</title>
+  <link rel="stylesheet" href="/frontend/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Multi-Modal Campaign Asset Generator</h1>
+    <p class="subtitle">Enter your campaign brief below to generate ad copy and image ideas.</p>
+
+    <form id="campaignForm">
+      <label>Campaign Name</label>
+      <input type="text" id="campaign_name" placeholder="e.g., Summer Splash 2025" required />
+
+      <label>Product Name</label>
+      <input type="text" id="product_name" placeholder="e.g., AquaFizz Sparkling Water" required />
+
+      <label>Target Audience</label>
+      <textarea id="target_audience" placeholder="e.g., Young adults looking for healthy, refreshing drinks" required></textarea>
+
+      <label>Tone</label>
+      <input type="text" id="tone" placeholder="e.g., Fun and Energetic" required />
+
+      <label>Goals</label>
+      <textarea id="goals" placeholder="e.g., Increase brand awareness and engagement on social media" required></textarea>
+
+      <button type="submit">Generate Campaign</button>
+    </form>
+
+    <div id="result" class="result hidden">
+      <h2>✨ Generated Campaign Assets</h2>
+      <div id="output"></div>
+    </div>
+  </div>
+
+  <script src="/frontend/script.js"></script>
+</body>
+</html>

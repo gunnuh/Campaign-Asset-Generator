@@ -1,0 +1,3 @@
+Problem 2: Multi-Modal Campaign Asset Generator
+
+Statement: Build an agent that takes a campaign brief, generates multiple ad copy variations, creates image generation prompts for each, calls image generation API, evaluates copy-image coherence, and packages best combinations with A/B test recommendations.
